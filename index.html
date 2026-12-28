@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1720" />
+  <title>TruckCheck – Interactive Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-ribbon">CLIENT DEMO · SAMPLE DATA · HARDWARE ACTIONS ARE SIMULATED</div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="logo">TC</div><div><strong>TruckCheck</strong><small>Northstar Transport</small></div></div>
+      <nav id="nav">
+        <button class="active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+        <button data-page="entry"><span>＋</span> New truck entry</button>
+        <button data-page="history"><span>▤</span> Visit history</button>
+        <button data-page="reports"><span>▥</span> Reports</button>
+        <button data-page="locations"><span>⌖</span> Location master</button>
+        <button data-page="printer"><span>▣</span> Printer settings</button>
+        <button data-page="settings"><span>⚙</span> Company settings</button>
+      </nav>
+      <div class="operator"><div class="avatar">AS</div><div><b>Arjun Singh</b><small>Operator · Gate 01</small></div></div>
+    </aside>
+    <main>
+      <header><button class="menu" id="menu">☰</button><div><p class="eyebrow">Sunday, 28 December 2026</p><h1 id="page-title">Good morning, Arjun</h1></div><div class="header-actions"><span class="offline"><i></i> Offline ready</span><button class="icon-btn">◔</button></div></header>
+      <section id="content"></section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="modal"><div class="modal-card" id="modal-card"></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
